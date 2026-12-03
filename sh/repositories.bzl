@@ -44,10 +44,10 @@ def rules_sh_dependencies():
     maybe(
         http_archive,
         name = "bazel_features",
-        sha256 = "2ed1fdce7e51ba2149dfab73eab6e402217c8e27d17e1d4a48d4d86bdd9eaef6",
-        strip_prefix = "bazel_features-1.55.0",
+        sha256 = "6791dbf85c0a8edf5be06d74bdf5161470dc91a802f4734cbf84d7d335cb3d9e",
+        strip_prefix = "bazel_features-1.57.0",
         urls = [
-            "https://github.com/bazel-contrib/bazel_features/releases/download/v1.55.0/bazel_features-v1.55.0.tar.gz",
+            "https://github.com/bazel-contrib/bazel_features/releases/download/v1.57.0/bazel_features-v1.57.0.tar.gz",
         ],
     )
     maybe(
