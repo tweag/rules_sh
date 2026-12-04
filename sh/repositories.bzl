@@ -62,10 +62,10 @@ def rules_sh_dependencies():
     maybe(
         http_archive,
         name = "rules_python",
-        sha256 = "693759df31e7cd2efa44378207a7d487c40145d32a54878005af47dee27bef72",
-        strip_prefix = "rules_python-2.5.1",
+        sha256 = "44e988b012873b47c710f53bfcd561e023f90417eb2991da61cf9205e2f16f6a",
+        strip_prefix = "rules_python-2.5.2",
         urls = [
-            "https://github.com/bazelbuild/rules_python/releases/download/2.5.1/rules_python-2.5.1.tar.gz",
+            "https://github.com/bazelbuild/rules_python/releases/download/2.5.2/rules_python-2.5.2.tar.gz",
         ],
     )
     maybe(
