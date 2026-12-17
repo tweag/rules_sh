@@ -34,11 +34,11 @@ def rules_sh_dependencies():
     maybe(
         http_archive,
         name = "rules_cc",
-        sha256 = "81c10a95a5c22d838276ee90d712635d6042419fdfca5ef88328226b6321e53b",
-        strip_prefix = "rules_cc-0.2.22",
+        sha256 = "e1922c18da2a3b8514a45d9c086ed840468c93b8ff1449f25bb837006733729e",
+        strip_prefix = "rules_cc-0.2.31",
         urls = [
-            "https://mirror.bazel.build/github.com/bazelbuild/rules_cc/releases/download/0.2.22/rules_cc-0.2.22.tar.gz",
-            "https://github.com/bazelbuild/rules_cc/releases/download/0.2.22/rules_cc-0.2.22.tar.gz",
+            "https://mirror.bazel.build/github.com/bazelbuild/rules_cc/releases/download/0.2.31/rules_cc-0.2.31.tar.gz",
+            "https://github.com/bazelbuild/rules_cc/releases/download/0.2.31/rules_cc-0.2.31.tar.gz",
         ],
     )
     maybe(
