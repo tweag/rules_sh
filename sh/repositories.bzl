@@ -53,10 +53,10 @@ def rules_sh_dependencies():
     maybe(
         http_archive,
         name = "com_google_protobuf",
-        sha256 = "877bf9f880631aa31daf2c09896276985696728137fcd43cc534a28c5566d9ba",
-        strip_prefix = "protobuf-29.6",
+        sha256 = "860ce50b453364b758cec7edd13d9adbb999e00eca5a535bc5bbe5c0d2e7cb61",
+        strip_prefix = "protobuf-37.1",
         urls = [
-            "https://github.com/protocolbuffers/protobuf/releases/download/v29.6/protobuf-29.6.tar.gz",
+            "https://github.com/protocolbuffers/protobuf/releases/download/v37.1/protobuf-37.1.tar.gz",
         ],
     )
     maybe(
